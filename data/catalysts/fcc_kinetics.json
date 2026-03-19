@@ -1,0 +1,58 @@
+{
+  "fcc": {
+    "kinetics_model": "4-lump_weekman_nace",
+    "lumps": ["VGO", "Gasoline", "LCO_HCO", "Gas_Coke"],
+    "rate_constants": {
+      "k1_VGO_to_Gasoline": {"k0": 1.2e6, "Ea_kJ_mol": 75.0},
+      "k2_VGO_to_LCO": {"k0": 8.5e5, "Ea_kJ_mol": 72.0},
+      "k3_VGO_to_Gas": {"k0": 3.2e5, "Ea_kJ_mol": 80.0},
+      "k4_Gasoline_to_Gas": {"k0": 2.1e7, "Ea_kJ_mol": 95.0}
+    },
+    "catalyst_deactivation": {
+      "alpha": 0.15,
+      " coke_burn_rate": 0.85
+    },
+    "operating_range": {
+      "riser_T_min": 480,
+      "riser_T_max": 560,
+      "regen_T_min": 650,
+      "regen_T_max": 760
+    }
+  },
+  "reformer": {
+    "kinetics_model": "severity_correlation",
+    "severity_equation": "(T-490)/50 + (10.5-P)/10",
+    "ron_correlation": {
+      "base_ron": 86,
+      "severity_coefficient": 14,
+      "naphthene_penalty": 2
+    },
+    "yield_correlations": {
+      "reformate_vol": {"intercept": 0.88, "slope": -0.06},
+      "h2_wt": {"intercept": 0.024, "slope": 0.010}
+    },
+    "operating_range": {
+      "T_min": 480,
+      "T_max": 540,
+      "P_min": 3,
+      "P_max": 15,
+      "H2HC_min": 2.5
+    }
+  },
+  "hdt_hds": {
+    "kinetics_model": "power_law",
+    "reaction_order": 1.5,
+    "rate_constants": {
+      "naphtha_HDS": {"k0": 0.20, "Ea_kJ_mol": 80.0},
+      "diesel_HDS": {"k0": 0.15, "Ea_kJ_mol": 85.0},
+      "kero_HDS": {"k0": 0.18, "Ea_kJ_mol": 82.0},
+      "VGO_HDS": {"k0": 0.12, "Ea_kJ_mol": 90.0}
+    },
+    "HDN_rate_constants": {
+      "naphtha_HDN": {"k0": 0.08, "Ea_kJ_mol": 75.0},
+      "diesel_HDN": {"k0": 0.06, "Ea_kJ_mol": 80.0}
+    },
+    "h2_pressure_exponent": 0.5,
+    "minimum_sulfur_ppm": 5
+  }
+}

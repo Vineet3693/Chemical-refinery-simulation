@@ -1,0 +1,72 @@
+{
+  "Arab_Light": {
+    "differential_per_bbl": 0.5,
+    "quality_adjustment": {
+      "api_bonus": 0.0,
+      "sulfur_penalty": 0.2
+    }
+  },
+  "Arab_Heavy": {
+    "differential_per_bbl": -2.5,
+    "quality_adjustment": {
+      "api_bonus": -1.5,
+      "sulfur_penalty": 1.8
+    }
+  },
+  "Bombay_High": {
+    "differential_per_bbl": 1.2,
+    "quality_adjustment": {
+      "api_bonus": 0.3,
+      "sulfur_penalty": -0.1
+    }
+  },
+  "Ravva": {
+    "differential_per_bbl": 0.8,
+    "quality_adjustment": {
+      "api_bonus": 0.2,
+      "sulfur_penalty": 0.0
+    }
+  },
+  "Mangala": {
+    "differential_per_bbl": 0.6,
+    "quality_adjustment": {
+      "api_bonus": 0.1,
+      "sulfur_penalty": 0.1
+    }
+  },
+  "Urals": {
+    "differential_per_bbl": -3.0,
+    "quality_adjustment": {
+      "api_bonus": -1.0,
+      "sulfur_penalty": 1.5
+    }
+  },
+  "ESPO": {
+    "differential_per_bbl": 1.5,
+    "quality_adjustment": {
+      "api_bonus": 0.4,
+      "sulfur_penalty": -0.2
+    }
+  },
+  "Bonny_Light": {
+    "differential_per_bbl": 2.0,
+    "quality_adjustment": {
+      "api_bonus": 0.5,
+      "sulfur_penalty": -0.3
+    }
+  },
+  "Basra_Light": {
+    "differential_per_bbl": -1.0,
+    "quality_adjustment": {
+      "api_bonus": -0.3,
+      "sulfur_penalty": 0.8
+    }
+  },
+  "Maya": {
+    "differential_per_bbl": -4.0,
+    "quality_adjustment": {
+      "api_bonus": -2.0,
+      "sulfur_penalty": 2.5
+    }
+  }
+}

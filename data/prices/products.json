@@ -1,0 +1,17 @@
+{
+  "gasoline": 1.18,
+  "diesel": 1.14,
+  "atf": 1.15,
+  "lpg": 0.72,
+  "naphtha": 0.85,
+  "fuel_oil": 0.60,
+  "sulfur": 40.0,
+  "coke": 35.0,
+  "reformate": 1.22,
+  "isomerate": 0.98,
+  "h2_import": 800.0,
+  "propylene": 0.95,
+  "benzene": 1.35,
+  "toluene": 1.28,
+  "mixed_xylenes": 1.30
+}
