@@ -1,0 +1,80 @@
+:root {
+  --bg: #0a0c10;
+  --bg-surface: #0f1218;
+  --bg-panel: #1a2030;
+  --border: #2a3548;
+  --hot: #f59e0b;
+  --cold: #38bdf8;
+  --h2: #34d399;
+  --danger: #f87171;
+  --warning: #fb923c;
+  --text: #e2e8f0;
+  --muted: #64748b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* Utility classes */
+.text-mono {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.border-accent-hot {
+  border-left: 3px solid var(--hot);
+}
+
+.border-accent-cold {
+  border-left: 3px solid var(--cold);
+}
+
+.border-accent-h2 {
+  border-left: 3px solid var(--h2);
+}
+
+.border-accent-danger {
+  border-left: 3px solid var(--danger);
+}

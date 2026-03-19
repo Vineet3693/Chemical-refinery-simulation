@@ -1,0 +1,30 @@
+{
+  "solver": {
+    "tolerance": 1e-4,
+    "max_iterations": 50,
+    "wegstein_q_min": -2.0,
+    "wegstein_q_max": 0.0,
+    "recycle_convergence_method": "wegstein"
+  },
+  "stream_defaults": {
+    "reference_temperature_c": 25,
+    "reference_pressure_bar": 1.013,
+    "water_density_kg_m3": 1000,
+    "air_density_kg_m3": 1.2
+  },
+  "unit_defaults": {
+    "pressure_drop_bar": 0.2,
+    "heat_loss_percent": 2.0,
+    "efficiency_default": 0.95
+  },
+  "alarm_settings": {
+    "check_interval_sec": 1,
+    "alarm_history_size": 100,
+    "auto_acknowledge_soft_alarms": false
+  },
+  "live_mode": {
+    "default_timestep_sec": 60,
+    "max_speed_multiplier": 100,
+    "trend_buffer_size": 60
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "cd": {
+    "capacity_tph": 500,
+    "design_temperature_c": 400,
+    "design_pressure_bar": 3.5,
+    "tray_count": 28,
+    "diameter_m": 6.5,
+    "height_m": 55,
+    "reflux_ratio_design": 2.5,
+    "overhead_T_max": 120,
+    "bottom_T_max": 380
+  },
+  "vdu": {
+    "capacity_tph": 200,
+    "design_temperature_c": 420,
+    "vacuum_pressure_mmHg": 30,
+    "stripping_steam_kg_t": 15,
+    "LVGO_cut_T": 380,
+    "HVGO_cut_T": 480
+  },
+  "fcc": {
+    "capacity_tph": 150,
+    "riser_diameter_m": 1.2,
+    "riser_height_m": 35,
+    "regenerator_diameter_m": 8.0,
+    "catalyst_inventory_t": 250,
+    "air_blower_capacity_Nm3_min": 2500,
+    "riser_T_max": 560,
+    "regen_T_max": 760
+  },
+  "hcu": {
+    "capacity_tph": 100,
+    "reactor_count": 2,
+    "design_pressure_bar": 200,
+    "design_temperature_c": 430,
+    "catalyst_volume_m3": 80,
+    "h2_compressor_power_MW": 12
+  },
+  "coker": {
+    "capacity_tph": 80,
+    "drum_count": 2,
+    "drum_diameter_m": 5.5,
+    "drum_height_m": 30,
+    "furnace_T_max": 515,
+    "cycle_time_h": 30,
+    "coke_drums_switch_interval_h": 16
+  },
+  "reformer": {
+    "capacity_tph": 60,
+    "reactor_count": 4,
+    "catalyst_type": "Pt-Re/Al2O3",
+    "design_severity": 95,
+    "T_max": 540,
+    "P_min_bar": 3,
+    "H2HC_min": 2.5
+  },
+  "isomerization": {
+    "capacity_tph": 40,
+    "catalyst_type": "Pt/Zeolite",
+    "T_range_c": [120, 180],
+    "DIH_recycle": true
+  },
+  "amine": {
+    "capacity_Nm3h": 50000,
+    "amine_type": "MDEA",
+    "amine_concentration_wt": 50,
+    "circulation_rate_m3h": 150,
+    "H2S_removal_eff": 0.999
+  },
+  "sru": {
+    "capacity_tpd_sulfur": 150,
+    "stages": 2,
+    "tgту_included": true,
+    "total_recovery": 0.995
+  },
+  "sws": {
+    "capacity_m3h": 80,
+    "stripping_steam_kg_m3": 25,
+    "NH3_removal_eff": 0.99,
+    "H2S_removal_eff": 0.999
+  }
+}

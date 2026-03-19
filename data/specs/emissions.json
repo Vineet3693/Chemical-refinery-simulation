@@ -1,0 +1,28 @@
+{
+  "CO2_factors": {
+    "fuel_gas_kg_per_GJ": 56.1,
+    "flare_kg_per_GJ": 75.0,
+    "electricity_kg_per_kWh": 0.82,
+    "steam_kg_per_t": 120.0,
+    "fcc_coke_factor": 3.67
+  },
+  "SO2_factors": {
+    "sulfur_to_SO2_factor": 2.0,
+    "fuel_gas_assumed_S_wt": 0.01,
+    "coke_assumed_S_wt": 0.02
+  },
+  "NOx_factors": {
+    "furnace_kg_per_GJ": 0.05,
+    "gas_turbine_kg_per_GJ": 0.08,
+    "boiler_kg_per_GJ": 0.04
+  },
+  "methane_slip": {
+    "fugitive_emissions_t_per_year": 50,
+    "venting_t_per_year": 20
+  },
+  "scope_definitions": {
+    "scope1": "Direct emissions from combustion and process",
+    "scope2": "Indirect emissions from purchased electricity/steam",
+    "scope3": "Upstream/downstream value chain (not tracked)"
+  }
+}

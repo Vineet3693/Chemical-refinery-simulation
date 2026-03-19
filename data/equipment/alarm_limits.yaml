@@ -1,0 +1,48 @@
+{
+  "cd": {
+    "temperature_c": {"soft_min": 100, "soft_max": 380, "hard_min": 80, "hard_max": 400},
+    "pressure_bar": {"soft_max": 3.0, "hard_max": 4.0},
+    "reflux_ratio": {"soft_min": 1.5, "hard_min": 1.0},
+    "flood_percent": {"soft_max": 85, "hard_max": 95}
+  },
+  "vdu": {
+    "temperature_c": {"soft_max": 420, "hard_max": 440},
+    "vacuum_mmHg": {"soft_max": 40, "hard_max": 60},
+    "steam_rate": {"soft_max": 20, "hard_max": 30}
+  },
+  "fcc": {
+    "riser_T_c": {"soft_max": 550, "hard_max": 560},
+    "regen_T_c": {"soft_max": 750, "hard_max": 760},
+    "CO_fluegas_ppm": {"soft_max": 400, "hard_max": 500},
+    "catalyst_level": {"soft_min": 60, "soft_max": 90}
+  },
+  "hcu": {
+    "reactor_T_c": {"soft_max": 420, "hard_max": 430},
+    "pressure_bar": {"soft_max": 190, "hard_max": 200},
+    "H2_purity": {"soft_min": 85, "hard_min": 80},
+    "conversion": {"soft_max": 92, "hard_max": 95}
+  },
+  "coker": {
+    "furnace_T_c": {"soft_max": 510, "hard_max": 515},
+    "drum_pressure_bar": {"soft_max": 3.0, "hard_max": 3.5},
+    "drum_level": {"soft_max": 90, "hard_max": 95}
+  },
+  "reformer": {
+    "reactor_T_c": {"soft_max": 535, "hard_max": 540},
+    "H2HC_ratio": {"soft_min": 3.0, "hard_min": 2.5},
+    "chloride_ppm": {"soft_max": 0.8, "hard_max": 1.0}
+  },
+  "dht": {
+    "reactor_T_c": {"soft_max": 390, "hard_max": 400},
+    "product_S_ppm": {"soft_max": 8, "hard_max": 10},
+    "pressure_bar": {"soft_max": 65, "hard_max": 70}
+  },
+  "h2_network": {
+    "deficit_tph": {"soft_max": 0, "hard_max": 5},
+    "import_cost_per_h": {"soft_max": 5000, "hard_max": 10000}
+  },
+  "economics": {
+    "gross_margin_per_bbl": {"soft_min": 5, "hard_min": 0},
+    "net_margin_per_bbl": {"soft_min": 2, "hard_min": -5}
+  }
+}
